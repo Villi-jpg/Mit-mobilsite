@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Komponenter</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f5f6fa;
+      }
+
+      header {
+        background: #0b1220;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      header h1 {
+        margin: 0;
+      }
+
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      nav li {
+        background: white;
+        margin: 8px;
+        padding: 14px;
+        text-align: center;
+        font-weight: bold;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+
+      nav a {
+        text-decoration: none;
+        color: black;
+        display: block;
+      }
+
+      main {
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 16px;
+      }
+
+      section {
+        background: white;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        margin-top: 0;
+      }
+
+      p {
+        margin-bottom: 12px;
+      }
+
+      footer {
+        background: #0b1220;
+        color: white;
+        text-align: center;
+        padding: 16px;
+        margin-top: 20px;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-bottom: 12px;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Komponenter</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="min_computer.html">Min computer</a></li>
+        <li><a href="operativsystemer.html">Operativsystemer</a></li>
+        <li><a href="komponenter.html">Komponenter</a></li>
+        <li><a href="galleri.html">Galleri</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section>
+        <h1>Vigtige komponenter i vores PC</h1>
+
+        <h4>CPU</h4>
+        <img src="assets/cpu.jpg" alt="Billede af en CPU" />
+        <p>CPU'en er din computers 'Central Processing Unit'. Lidt ligesom din hjerne er hos dig. Bygger du en stationær computer, vil det første, du vælger, oftest være CPU...</p>
+
+        <h3>GPU</h3>
+        <img src="assets/gpu.jpg" alt="Billede af en GPU" />
+        <p>GPU kan du måske regne ud, hvad står for? Nemlig, 'Graphic Processing Unit'...</p>
+
+        <h3>RAM</h3>
+        <img src="assets/ram.png" alt="Billede af RAM" />
+        <p>RAM, som vi nævnte kort under GPU, er hukommelse for computeren...</p>
+      </section>
+
+      <section>
+        <h3>Køling</h3>
+        <img src="assets/cooler_master_hyper_212_vs_corsair_h80i.jpg" alt="Billede af køling" />
+
+        <h3>Luftkøling</h3>
+        <p>Den mest almindelige måde at køle en computer på, er luftkøling...</p>
+
+        <h3>Vandkøling</h3>
+        <p>Skal din køling være fancy og futuristisk, er vandkøling måske et kig værd...</p>
+      </section>
+
+      <section>
+        <h3>Motherboard</h3>
+        <img src="assets/bund.jpg" alt="Billede af et bundkort" />
+        <p>Bundkortet er "pladen", du sætter din CPU, din GPU og dine RAM fast i...</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Mit Website</p>
+    </footer>
+  </body>
+</html>
